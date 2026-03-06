@@ -1,0 +1,33 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="#FDF5E6" stroke="#BF953F" stroke-width="3"/>
+  
+  <!-- Decorative Pattern (Djerbian Style) -->
+  <g transform="translate(100, 100)">
+    <!-- Central Star/Flower Pattern -->
+    <g fill="#BF953F" opacity="0.8">
+      <path d="M 0,-40 L 8,-12 L 36,-12 L 12,4 L 20,32 L 0,16 L -20,32 L -12,4 L -36,-12 L -8,-12 Z" />
+    </g>
+    
+    <!-- Ornamental Border Elements -->
+    <circle cx="0" cy="-60" r="4" fill="#BF953F"/>
+    <circle cx="0" cy="60" r="4" fill="#BF953F"/>
+    <circle cx="-60" cy="0" r="4" fill="#BF953F"/>
+    <circle cx="60" cy="0" r="4" fill="#BF953F"/>
+    
+    <!-- Decorative Lines -->
+    <line x1="0" y1="-50" x2="0" y2="-65" stroke="#BF953F" stroke-width="2"/>
+    <line x1="0" y1="50" x2="0" y2="65" stroke="#BF953F" stroke-width="2"/>
+    <line x1="-50" y1="0" x2="-65" y2="0" stroke="#BF953F" stroke-width="2"/>
+    <line x1="50" y1="0" x2="65" y2="0" stroke="#BF953F" stroke-width="2"/>
+  </g>
+  
+  <!-- Text "ABIR" -->
+  <text x="100" y="130" font-family="serif" font-size="28" font-weight="bold" fill="#0A0A0A" text-anchor="middle" letter-spacing="2">ABIR</text>
+  
+  <!-- Text "MODE" -->
+  <text x="100" y="155" font-family="serif" font-size="20" font-weight="bold" fill="#BF953F" text-anchor="middle" letter-spacing="3">MODE</text>
+  
+  <!-- Small decorative line -->
+  <line x1="60" y1="140" x2="140" y2="140" stroke="#BF953F" stroke-width="1.5"/>
+</svg>

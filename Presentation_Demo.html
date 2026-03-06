@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUIWA ACCESSOIRES - Démo Projet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .page-break {
+            page-break-before: always;
+        }
+
+        /* Remove default browser headers/footers */
+        @page {
+            margin: 0;
+            size: auto;
+        }
+
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+
+            body {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+                margin: 0;
+                padding: 40px;
+                /* Compensate for @page margin: 0 */
+            }
+
+            /* Ensure backgrounds are printed */
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Cover Page -->
+    <div
+        class="min-h-screen flex flex-col items-center justify-center text-center p-12 bg-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-amber-500 to-amber-300"></div>
+
+
+
+        <h1 class="text-6xl font-extrabold text-slate-900 mb-4 tracking-tight">
+            ABIR <span class="text-amber-500">MODE</span>
+        </h1>
+        <p class="text-2xl text-slate-500 font-light mb-12 max-w-2xl">
+            La nouvelle expérience E-Commerce pour vos équipements high-tech.
+        </p>
+
+        <div
+            class="bg-slate-900 text-white p-8 rounded-2xl shadow-2xl max-w-xl w-full border border-slate-700 mb-12 transform rotate-1 hover:rotate-0 transition-transform duration-500">
+            <p class="text-gray-400 text-sm mb-2 uppercase tracking-wide font-semibold">Lien de la Démo Live</p>
+            <a href="https://guiwa-accessoires.onrender.com" target="_blank"
+                class="text-2xl md:text-3xl font-bold text-amber-400 hover:text-amber-300 break-all underline decoration-2 decoration-amber-500/30 underline-offset-4 transition-colors">
+                guiwa-accessoires.onrender.com
+            </a>
+            <div class="mt-6 flex justify-center gap-2">
+                <span class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></span>
+                <span class="text-xs text-green-400 font-medium">Serveur en ligne</span>
+            </div>
+        </div>
+
+        <div class="text-sm text-gray-400 mt-auto">
+            Généré le 23 Janvier 2026
+        </div>
+    </div>
+
+    <!-- Overview Page -->
+    <div class="page-break min-h-screen bg-slate-50 p-12">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-slate-900 mb-2 border-l-8 border-amber-500 pl-6">Vue d'ensemble</h2>
+            <p class="text-xl text-gray-500 mb-12 pl-8">Une interface immersive, rapide et entièrement responsive.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                <!-- Desktop Home -->
+                <div class="md:col-span-2 group">
+                    <div
+                        class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100 transform transition-all group-hover:scale-[1.01]">
+                        <div class="bg-slate-100 px-4 py-3 border-b flex gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                        </div>
+                        <img src="screenshots/desktop_home.png" alt="Desktop Home" class="w-full h-auto object-cover">
+                    </div>
+                    <p class="mt-4 text-center font-bold text-slate-600">Page d'Accueil (Desktop)</p>
+                </div>
+
+                <!-- Mobile Home -->
+                <div class="md:col-span-1 group">
+                    <div
+                        class="bg-slate-900 rounded-[2.5rem] p-3 shadow-2xl border-4 border-slate-800 mx-auto max-w-[300px] transform transition-all group-hover:-translate-y-2">
+                        <div class="bg-black rounded-[2rem] overflow-hidden border border-gray-800 relative">
+                            <!-- Notch -->
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-1/3 h-6 bg-black rounded-b-xl z-20">
+                            </div>
+                            <img src="screenshots/mobile_home.png" alt="Mobile Home" class="w-full h-auto block">
+                        </div>
+                    </div>
+                    <p class="mt-6 text-center font-bold text-slate-600">Experience Mobile</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shop & Details Page -->
+    <div class="page-break min-h-screen bg-white p-12">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-slate-900 mb-2 border-l-8 border-amber-500 pl-6">Boutique & Produits</h2>
+            <p class="text-xl text-gray-500 mb-12 pl-8">Navigation fluide et mise en avant des produits.</p>
+
+            <div class="space-y-16">
+                <!-- Shop Grid -->
+                <div>
+                    <div class="bg-slate-900 rounded-xl shadow-2xl overflow-hidden border border-slate-800">
+                        <img src="screenshots/desktop_shop.png" alt="Shop Page"
+                            class="w-full opacity-90 hover:opacity-100 transition-opacity">
+                    </div>
+                    <p class="mt-3 text-sm text-gray-400 font-mono text-right">01. Catalogue Produits</p>
+                </div>
+
+                <!-- Product Detail -->
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-8 items-center">
+                    <div class="md:col-span-3">
+                        <div class="bg-white rounded-xl shadow-2xl overflow-hidden border border-gray-200">
+                            <img src="screenshots/desktop_product_details.png" alt="Product Details" class="w-full">
+                        </div>
+                    </div>
+                    <div class="md:col-span-2">
+                        <h3 class="text-2xl font-bold text-slate-800 mb-4">Fiche Produit Détaillée</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-center gap-2">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Galerie d'images haute qualité
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Sélection des variantes
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                                Interface d'ajout au panier intuitive
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services & Identité Page -->
+    <div class="page-break min-h-screen bg-slate-900 text-white p-12 relative overflow-hidden">
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-amber-500 rounded-bl-full opacity-10"></div>
+        <div class="absolute bottom-0 left-0 w-32 h-32 bg-amber-500 rounded-tr-full opacity-10"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <h2 class="text-4xl font-bold text-white mb-2 border-l-8 border-amber-500 pl-6">Services & Identité</h2>
+            <p class="text-xl text-gray-400 mb-12 pl-8">Plus qu'une boutique, une expertise complète.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+                <!-- About Page - Featured Big -->
+                <div class="md:col-span-2">
+                    <div class="bg-slate-800 rounded-2xl p-2 shadow-2xl border border-slate-700">
+                        <div class="bg-black rounded-xl overflow-hidden">
+                            <img src="screenshots/desktop_about.png" alt="About Page"
+                                class="w-full h-auto object-cover opacity-90 hover:opacity-100 transition-opacity">
+                        </div>
+                    </div>
+                    <p class="mt-4 text-center font-bold text-amber-500">Une Identité Forte & Professionnelle</p>
+                </div>
+
+                <!-- Repair Service -->
+                <div class="group">
+                    <div
+                        class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 shadow-lg transform transition group-hover:-translate-y-2">
+                        <img src="screenshots/desktop_repair.png" alt="Repair Service"
+                            class="w-full h-48 object-cover object-top">
+                        <div class="p-6">
+                            <h4 class="font-bold text-lg mb-2">Service de Réparation</h4>
+                            <p class="text-gray-400 text-sm">Design intuitif pour la prise de rendez-vous et le
+                                diagnostic.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sell Service -->
+                <div class="group">
+                    <div
+                        class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 shadow-lg transform transition group-hover:-translate-y-2">
+                        <img src="screenshots/desktop_sell.png" alt="Sell Service"
+                            class="w-full h-48 object-cover object-top">
+                        <div class="p-6">
+                            <h4 class="font-bold text-lg mb-2">Rachat & Recyclage</h4>
+                            <p class="text-gray-400 text-sm">Interface claire pour l'estimation et la revente de
+                                matériel.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- User Flow -->
+    <div class="page-break min-h-screen bg-slate-50 p-12">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-slate-900 mb-2 border-l-8 border-amber-500 pl-6">Parcours Utilisateur
+            </h2>
+            <p class="text-xl text-gray-500 mb-12 pl-8">De l'inscription à la confirmation de commande.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Login -->
+                <div class="flex flex-col">
+                    <div class="flex-grow bg-white rounded-lg shadow-md overflow-hidden border border-gray-200 mb-4">
+                        <img src="screenshots/desktop_login.png" alt="Login"
+                            class="w-full h-full object-cover object-top">
+                    </div>
+                    <h4 class="font-bold text-center text-slate-700">1. Authentification</h4>
+                </div>
+
+                <!-- Cart/Checkout -->
+                <div class="flex flex-col">
+                    <div class="flex-grow bg-white rounded-lg shadow-md overflow-hidden border border-gray-200 mb-4">
+                        <img src="screenshots/desktop_cart.png" alt="Cart"
+                            class="w-full h-full object-cover object-top">
+                    </div>
+                    <h4 class="font-bold text-center text-slate-700">2. Panier & Commande</h4>
+                </div>
+
+                <!-- Success -->
+                <div class="flex flex-col">
+                    <div class="flex-grow bg-white rounded-lg shadow-md overflow-hidden border border-gray-200 mb-4">
+                        <img src="screenshots/desktop_order_success.png" alt="Success"
+                            class="w-full h-full object-cover object-top">
+                    </div>
+                    <h4 class="font-bold text-center text-green-600">3. Confirmation</h4>
+                </div>
+            </div>
+
+            <div class="mt-20 text-center">
+                <button onclick="window.print()"
+                    class="no-print px-8 py-4 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-full shadow-lg transform transition hover:-translate-y-1">
+                    🖨️ Imprimer / Sauvegarder en PDF
+                </button>
+                <p class="no-print mt-4 text-sm text-gray-500">Cliquez ci-dessus ou faites CTRL + P pour enregistrer en
+                    PDF.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
